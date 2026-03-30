@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>商品动销分析与预警系统</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Sidebar -->
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <h1>商品动销分析与预警</h1>
+    <span>女装连锁经营分析 Demo</span>
+  </div>
+  <nav class="sidebar-nav">
+    <a href="#" data-page="dashboard" class="active"><span class="icon">📊</span> 经营概览</a>
+    <a href="#" data-page="products"><span class="icon">👗</span> 商品分析</a>
+    <a href="#" data-page="stores"><span class="icon">🏪</span> 门店分析</a>
+    <a href="#" data-page="alerts"><span class="icon">🔔</span> 预警中心</a>
+    <a href="#" data-page="feedback"><span class="icon">💬</span> 客户反馈分析</a>
+  </nav>
+  <div class="sidebar-bottom">Demo v1.0 · 广州元亨利珍</div>
+</aside>
+
+<!-- Main Content -->
+<div class="main">
+  <div class="topbar">
+    <div class="topbar-left">
+      <h2 id="pageTitle">经营概览</h2>
+      <p>数据更新时间：2026-03-30 14:30 | 数据源：ERP + POS</p>
+    </div>
+    <div class="topbar-right">
+      <div class="ai-status">分析引擎运行中</div>
+    </div>
+  </div>
+  <div class="content" id="appContent"></div>
+</div>
+
+<!-- Modal -->
+<div class="modal-overlay" id="aiReportModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 id="modalTitle">详细分析</h3>
+      <button class="modal-close" onclick="App.closeModal()">&times;</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
